@@ -6,9 +6,9 @@ Download and install [http://www.python.org/ python], [http://www.scipy.org scip
 
 Then, if you have windows, you can use the spinmob windows installer from the downloads page. Otherwise, just make a "spinmob" folder in your [SitePackages python site-packages] directory and stick the source files there. You can either [InstallingFromSource swipe the latest version from google's fancy SVN server] (this is ideal) or get a less-frequently-updated version from the [https://code.google.com/p/spinmob/downloads/list downloads] section.
 
-2. [PyShell Start pyshell].
+#### 2. Start a Python shell (e.g. [PyShell Start pyshell] ).
 
-3. From the command line, import spinmob and start playing:
+#### 3. From the command line, import spinmob and start playing:
 ```python
 >>> import spinmob as s
 ```
