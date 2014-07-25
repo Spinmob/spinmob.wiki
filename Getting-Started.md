@@ -29,40 +29,40 @@ To see what databoxes can do, it's easiest to just create one and start playing 
 
 First, create a databox and add a column of data, with the column name 'my_column':
 
-{{{
+```python
 >>> d = s.data.databox()
 >>> d['my_column'] = [1,2,3]
-}}}
+```
 
 The names of all the columns are stored in the ordered list d.ckeys. You can see what's available by checking this list:
 
-{{{
+```python
 >>> d.ckeys
 ['my_column']
-}}}
+```
 
 You can access the data by name or by index:
 
-{{{
+```python
 >>> d['my_column']
 array([1, 2, 3])
 >>> d[0]
 array([1, 2, 3])
-}}}
+```
 
 You can also create columns by index; databox will auto-name them:
 
-{{{
+```python
 >>> d[1] = [10,20,11.5]
 >>> d.ckeys
 ['my_column', '_column1']
 >>> d['_column1']
 array([10,20,11.5])
-}}}
+```
 
 You can access and overwrite them by index or name interchangeably:
 
-{{{
+```python
 >>> d[1]
 array([10,20,11.5])
 >>> d[-1]
@@ -72,33 +72,33 @@ array([1, 2, 3])
 >>> d[0] = d['my_column']/2
 >>> d[0]
 >>> array([0, 1, 1])
-}}}
+```
 
 Heads up! These data columns are just numpy arrays, which follow all the numpy rules about integers.
 
-{{{
+```python
 >>> d[0] = s.numpy.array([1,2,3]) / 2.0
-}}}
+```
 
 should fix that. :)
 
 Now the databox has two columns. Try adding some header information:
 
-{{{
+```python
 >>> d.insert_header('test_header', 32)
 >>> d.insert_header('test_header2', [1,"test",45.3])
 >>> d.hkeys
 ['test_header2', 'test_header']
-}}}
+```
 
 Similar to columns, a list of header elements are contained in d.hkeys. You can access header elements using the d.h() function.
 
-{{{
+```python
 >>> d.h('test_header')
 32
 >>> d.h('ader2')
 [1, 'test', 45.299999999999997]
-}}}
+```
 
 Notice for headers you just need to specify enough of the string to distinguish it from the others.
 
@@ -106,31 +106,31 @@ Notice for headers you just need to specify enough of the string to distinguish 
 
 Now that we have a databox with some data in it, save it to a file:
 
-{{{
+```python
 >>> d.save_file()
-}}}
+```
 
 Open up the file with a text editor and see what it looks like inside. Hopefully this makes sense. For saving and loading it is also possible to change the delimiter: 
 
-{{{
+```python
 >>> d.delimiter = ','
-}}}
+```
 
 for example. By default, the delimiter is the python None object, which means "any white space".
 
 You can also load similarly-formatted data files. Try loading the first one you saved:
 
-{{{
+```python
 >>> d2 = s.data.load()
 >>> d2.hkeys
 >>> d2[-1]
-}}}
+```
 
 You can also use d.load_file() to load data into an existing databox, and 
 
-{{{
+```python
 >>> s.data.load_multiple()
-}}}
+```
 
 will return an array of databoxes.
 
@@ -147,19 +147,19 @@ Play with it and see what you can get away with. Currently databox prefers equal
 
 It is also possible to generate new columns of data using a databox script such as the following.
 
-{{{
+```python
 >>> d('3*c(1)+cos(c("my_column")/h("test_header"))')
 array([ 30.99987793,  60.99951176,  35.49890157])
-}}}
+```
 
 This will return 3 times column 1 plus the cosine of "my_column" over header element "test_header".
 
 The scripts are basically python syntax with a few additions. First, the scripts can see all the numpy functions like sin(), cos(), and sqrt(), along with the databox column and header query functions c() and h(). Second, you can write scripts with a new keyword "where", such as
 
-{{{
+```python
 >>> d('3*a+cos(b) where a=c(1); b=c("my_column")/h("test_header")')
 array([ 30.99987793,  60.99951176,  35.49890157])
-}}}
+```
 
 which does the same thing. Just make sure not to assign c or h as a variable :).
 
@@ -171,23 +171,23 @@ Spinmob has some high-level functions to help it plot things quickly with pylab.
 
 For example, if you want to quickly load a bunch of data files and plot column 0 versus column 2 on the same set of axes,
 
-{{{
+```python
 >>> s.plot.xy.files(0,2)
-}}}
+```
 
 will do the trick. If you want to quickly load a bunch of data files and plot some scripted combination of columns and header elements, you could use something like
 
-{{{
+```python
 >>> s.plot.xy.files('c(0)*1000', 'c(2)*cos(c(3))+h("Gain")')
-}}}
+```
 
 (provided columns 0 through 3 exist, are the same length, and the header element "Gain" is a number)
 
 If you have a bunch of files and want to plot one data point per file, this is also possible, with scripts like
 
-{{{
+```python
 >>> s.plot.xy.files('max(c(0))','h(0)',marker='o')
-}}}
+```
 
 Check out help(s.plot.xy.files) to learn about the various options. In fact, use help() on everything.
 
@@ -195,40 +195,40 @@ Check out help(s.plot.xy.files) to learn about the various options. In fact, use
 
 Under s.plot there are a few other plotting functions I wrote to get things done quickly. It is possible to plot functions in 1d or 2d, data arrays in 1d or 2d, and more. 1d functions are relatively straightforward:
 
-{{{
+```python
 >>> s.plot.xy.function('sin(x)')
 >>> s.plot.xy.function(['sin(x)','5*cos(x*3)','sqrt(x)'], -1, 10)
-}}}
+```
 
 It is possible to change the dependent variable using the kwarg 'p'. You can also define your own functions:
 
-{{{
+```python
 >>> def my_f(x): return x**2
 >>> s.plot.xy.function([my_f,'arcsin(x)'])
-}}}
+```
 
 Similarly, in 2d
 
-{{{
+```python
 >>> s.plot.image.function('sin(x*y)')
-}}}
+```
 
 or define your own.
 
 Once you have data plotted, there are a whole mess of functions to tweak these plots (most apply to 1d plots) found in 
 
-{{{
+```python
 >>> s.plot.tweaks
-}}}
+```
 
 Try, for example, manipulate_shown_data() or set_all_line_attributes(). The tweaks are all documented via help(). 
 
 I use tweaks so often I put them directly into the global namespace in my startup script with a line like
 
-{{{
+```python
 >>> import spinmob as s
 >>> st = s.plot.tweaks
-}}}
+```
 
 
 Up next: [RandomUsefulFunctions]
