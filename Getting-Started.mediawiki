@@ -1,4 +1,3 @@
-
 = Installing and Running =
 
 1. Install all the packages.
