@@ -1,6 +1,3 @@
-This is a manual port of the google wiki.
-
-#summary Setting up the environment and getting started with spinmob.
 
 = Installing and Running =
 
