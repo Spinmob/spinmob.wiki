@@ -5,4 +5,4 @@ https://code.google.com/p/spinmob/
 
 Spinmob was designed by Jack Sankey ( [http://sankeylab.blogspot.ca/p/home.html Sankey Optomechanics Lab] ) as an intuitive command line interface to perform data analysis.
 
-
+[Getting Started](Getting Started)
