@@ -1,3 +1,5 @@
+This was ported manually from the spinmob google code wiki, with git related edits.
+
 # Installing and Running
 
 #### 1. Install all the packages.
