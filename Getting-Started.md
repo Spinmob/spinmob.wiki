@@ -1,6 +1,6 @@
-= Installing and Running =
+# Installing and Running
 
-1. Install all the packages.
+## 1. Install all the packages.
 
 Download and install [http://www.python.org/ python], [http://www.scipy.org scipy and numpy], [http://matplotlib.sourceforge.net matplotlib], and [http://www.wxpython.org wxpython] (telling it to generate the tool scripts during install if possible). If you don't care about long downloads or hard drive space, you can also get all of these packages in the [http://www.enthought.com/ enthought python distribution].
 
