@@ -9,9 +9,9 @@ Then, if you have windows, you can use the spinmob windows installer from the do
 2. [PyShell Start pyshell].
 
 3. From the command line, import spinmob and start playing:
-{{{
+```python
 >>> import spinmob as s
-}}}
+```
 
 In all of the following we assume spinmob is imported as "s".
 
