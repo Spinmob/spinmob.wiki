@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 This was ported manually from the spinmob google code wiki, with git related edits.
 
 # Installing and Running
