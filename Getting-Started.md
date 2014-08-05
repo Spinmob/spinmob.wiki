@@ -1,4 +1,4 @@
-[[_TOC_]]
+[[TOC]]
 
 This was ported manually from the spinmob google code wiki, with git related edits.
 
