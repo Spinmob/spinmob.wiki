@@ -1,6 +1,6 @@
 Welcome to the spinmob wiki!
 
-We're moving development to git because [Andrew Jayich](www.google.ca/search?q=andrew+jayich) says it's the way to go and he has more time than [Jack Sankey](www.physics.mcgill.ca/~jack). You can find the old spinmob at google sites for the time being. The wiki there will give you an idea how stuff works, but there are API changes and other improvements underway.
+We're moving development to git because [Andrew Jayich](http://www.google.ca/search?q=andrew+jayich) says it's the way to go and he has more time than [Jack Sankey](http://www.physics.mcgill.ca/~jack). You can find the old spinmob at google sites for the time being. The wiki there will give you an idea how stuff works, but there are API changes and other improvements underway.
 
 Old website:
 https://code.google.com/p/spinmob/
