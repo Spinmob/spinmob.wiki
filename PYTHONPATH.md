@@ -18,7 +18,7 @@ See if you have a .bash_profile file
 $ ls -al
 ```
 
-If not make one
+If not, make one
 ```bash
 $ touch .bash_profile
 ```
