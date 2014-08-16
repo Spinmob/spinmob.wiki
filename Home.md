@@ -15,13 +15,9 @@ will pop up a file dialog to select some data files, then plot some processed co
 
 ```python
 >>> f = spinmob.data.fitter()
-```
 
-```python
 >>> f.set_data()
-```
 
-```python
 >>> f.fit()
 ```
 
