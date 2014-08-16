@@ -29,6 +29,7 @@ If spinmob is installed in your site-packages folder (or elsewhere) we want to m
 ```bash
 export PYTHONPTH=$PYTHONPATH:/usr/local/lib/python2.7/site-packages
 ```
-pitfall warning: 
+_**pitfall warning:**_ 
+
 If you have spaces around the "=" this will not work
 
