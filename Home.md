@@ -7,15 +7,23 @@ https://code.google.com/p/spinmob/
 
 Spinmob is designed as a quick interface for loading, saving, visualizing, and analyzing text-based data files. One can analyze and plot 100's of data files on the same set of axes with a single command line, e.g.
 
-`>>> spinmob.plot.xy.files(xscript="c(0)", yscript="h('gain')*cos(c(1)+c(2)*a) where a=3")`
+```python
+>>> spinmob.plot.xy.files(xscript="c(0)", yscript="h('gain')*cos(c(1)+c(2)*a) where a=3")
+```
 
 will pop up a file dialog to select some data files, then plot some processed combination of data columns c() and header elements h() from each data set on the same set of axes. There is also a nonlinear fit routine for simultaneously fitting multiple datasets to a single set of parameters that you can test with this code:
 
-`>>> f = spinmob.data.fitter()`
+```python
+>>> f = spinmob.data.fitter()
+```
 
-`>>> f.set_data()`
+```python
+>>> f.set_data()
+```
 
-`>>> f.fit()`
+```python
+>>> f.fit()
+```
 
 It will plot as you go. 
 
