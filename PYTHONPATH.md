@@ -46,7 +46,6 @@ You can also open a python shell and look for the path that you have set in the 
 ```python
 >>> import sys
 >>> sys.path
-
 ```
 
 
