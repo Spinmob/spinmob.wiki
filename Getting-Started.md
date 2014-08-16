@@ -1,5 +1,6 @@
-
 This was ported manually from the spinmob google code wiki, with git related edits.
+
+[[_TOC_]]
 
 # Installing and Running
 
