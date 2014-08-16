@@ -29,6 +29,27 @@ If spinmob is installed in your site-packages folder (or elsewhere) we want to m
 ```bash
 export PYTHONPTH=$PYTHONPATH:/usr/local/lib/python2.7/site-packages
 ```
+For these changes to take effect you need to open a new Terminal window (or tab). This is because scripts in your .bash_profile are run when you open a new shell.  
+
+
+### Checks
+To see you indeed have set the correct path from your shell you can
+```bash
+$ echo $PYTHONPATH
+```
+Which should output something similar to this
+```bash
+/usr/local/lib/python2.7/site-packages
+```
+
+You can also open a python shell and look for the path that you have set in the list output from the following
+```python
+>>> import sys
+>>> sys.path
+
+```
+
+
 _**pitfall warning:**_ 
 
 If you have spaces around the "=" this will not work
