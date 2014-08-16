@@ -30,6 +30,5 @@ If spinmob is installed in your site-packages folder (or elsewhere) we want to m
 export PYTHONPTH=$PYTHONPATH:/usr/local/lib/python2.7/site-packages
 ```
 pitfall warning: 
-***
 If you have spaces around the "=" this will not work
-***
+
