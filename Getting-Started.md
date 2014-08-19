@@ -5,7 +5,7 @@ This was ported manually from the spinmob google code wiki, with git related edi
 
 #### 1. Install all the packages.
 
-**All-in-one:** If you don't care about long downloads or hard drive space, you can also get all of the necessary packages with [https://code.google.com/p/pythonxy/ Python(x,y)]. 
+**All-in-one:** If you don't care about long downloads or hard drive space, you can also get all of the necessary packages with [Python(x,y)](https://code.google.com/p/pythonxy/). 
 
 **Individual downloads:** Download and install [http://www.python.org/ python2.7], [http://www.scipy.org scipy and numpy], [http://matplotlib.sourceforge.net matplotlib], and [https://bitbucket.org/spyder-ide/spyderlib Spyder]
 
