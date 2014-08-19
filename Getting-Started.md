@@ -4,7 +4,7 @@
 
 **All-in-one:** If you don't care about long downloads or hard drive space, you can also get all of the necessary packages with [Python(x,y)](https://code.google.com/p/pythonxy/). 
 
-**Individual downloads:** Download and install [Python2.7](http://www.python.org/), [scipy and numpy](http://www.scipy.org), [matplotlib/pylab](http://matplotlib.sourceforge.net matplotlib), and [Spyder](https://bitbucket.org/spyder-ide/spyderlib Spyder).
+**Individual downloads:** Download and install [Python2.7](http://www.python.org/), [scipy and numpy](http://www.scipy.org), [matplotlib / pylab](http://matplotlib.sourceforge.net matplotlib), and [Spyder](https://bitbucket.org/spyder-ide/spyderlib Spyder).
 
 **Installing spinmob:** Finally make a "spinmob" folder in your [SitePackages python site-packages] directory and clone the spinmob repository there.
 
