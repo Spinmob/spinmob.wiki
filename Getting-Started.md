@@ -5,11 +5,15 @@ This was ported manually from the spinmob google code wiki, with git related edi
 
 #### 1. Install all the packages.
 
-Download and install [http://www.python.org/ python], [http://www.scipy.org scipy and numpy], [http://matplotlib.sourceforge.net matplotlib], and [http://www.wxpython.org wxpython] (telling it to generate the tool scripts during install if possible). If you don't care about long downloads or hard drive space, you can also get all of these packages in either [https://code.google.com/p/pythonxy/ Python(x,y)], preferred, or  [http://www.enthought.com/ enthought python distribution].
+**All-in-one:** If you don't care about long downloads or hard drive space, you can also get all of the necessary packages with [https://code.google.com/p/pythonxy/ Python(x,y)]. 
 
-Then make a "spinmob" folder in your [SitePackages python site-packages] directory and clone the spinmob repository there.
+**Individual downloads:** Download and install [http://www.python.org/ python2.7], [http://www.scipy.org scipy and numpy], [http://matplotlib.sourceforge.net matplotlib], and [https://bitbucket.org/spyder-ide/spyderlib Spyder]
 
-#### 2. Start a Python shell (e.g. [PyShell Start pyshell] ).
+**Installing spinmob:** Finally make a "spinmob" folder in your [SitePackages python site-packages] directory and clone the spinmob repository there.
+
+#### 2. Start a Python shell.
+
+I can't recommend the standard python shell that came with Spyder highly enough. IPython is coming along, but there are strange bugs and freezes for some reason in Spyder; we're working on this for sure.
 
 #### 3. From the command line, import spinmob and start playing:
 ```python
@@ -22,7 +26,19 @@ In all of the following we assume spinmob is imported as "s".
 
 # A Quick Tutorial 
 
-In general, I tried to design this library so that everything running in the background starts with an underscore, such as "_plotting" or "_numpy". Everything the user (you) should play with does not. So essentially if there's something you want to do, try typing "s." and then navigating through the lists in pyshell to see what's available. There is additional functionality hidden in the underscore libraries but I have not tested these functions. They will make their way back into the main library as time progresses.
+In general, the module is designed so that there are fewer, high-level functions organized in a heirarchy, and the library is meant to be learned by exploration on the command line. After importing:
+
+```python
+>>> import spinmob as s
+``` 
+
+Type "s." and see what pops up in the shell. To play with data-related functionality, type "s.data." and see what pops up. For plotting, "s.plot.", and so on. There is additional functionality hidden in the underscore libraries but I have not finished testing these functions and / or they are very low-level and weird. When I have just finished a new install, my first test is always this command:
+
+```python
+>>> s.plot.magphase.function()
+```
+
+This should pop up a magnitude and phase plot for the supplied (default) complex function 1/(1+1j*x). If it popped up, spinmob & all its dependencies are correctly installed.
 
 ## Basic Data Handling 
 
@@ -151,26 +167,28 @@ Play with it and see what you can get away with. Currently databox prefers equal
 It is also possible to generate new columns of data using a databox script such as the following.
 
 ```python
->>> d('3*c(1)+cos(c("my_column")/h("test_header"))')
+>>> d('3*d[1]+cos(c("my_column")/h("test_header"))')
 array([ 30.99987793,  60.99951176,  35.49890157])
 ```
 
 This will return 3 times column 1 plus the cosine of "my_column" over header element "test_header".
 
-The scripts are basically python syntax with a few additions. First, the scripts can see all the numpy functions like sin(), cos(), and sqrt(), along with the databox column and header query functions c() and h(). Second, you can write scripts with a new keyword "where", such as
+The scripts are basically python syntax with a few additions. First, the scripts can see all the numpy functions like sin(), cos(), and sqrt(), along with the databox itself as "d" (always), thereby exposing all of its functionality such as column & header retrieval. As a shortcut, the column and header retrieval functions have been included as c() and h(). 
+
+Second, you can write scripts with the keyword "where", such as
 
 ```python
->>> d('3*a+cos(b) where a=c(1); b=c("my_column")/h("test_header")')
+>>> d('3*a+cos(b) where a=c(1); b=d["my_column"]/h("test_header")')
 array([ 30.99987793,  60.99951176,  35.49890157])
 ```
 
-which does the same thing. Just make sure not to assign c or h as a variable :).
+which does the same thing. Just make sure not to assign c or h as a variable if you want to use it to reference columns :). Also note the pythonic difference between c() and d[].
 
 It might seem silly to have the ability to execute scripts (i.e. why not just do them without the strings?) but they do have a purpose. They can shorten or organize a long expression, and they can be used in other automated scripts such as plotting, discussed below.
 
 ## Plotting 
 
-Spinmob has some high-level functions to help it plot things quickly with pylab. You can also access all of these things by typing "s.pylab."
+Spinmob has some high-level functions to help it plot things quickly with pylab. You can also access all of it by typing "s.plot." and "s.tweaks" or "s.plot.tweaks" (same thing). All of pylab is also available via "s.pylab".
 
 For example, if you want to quickly load a bunch of data files and plot column 0 versus column 2 on the same set of axes,
 
@@ -178,7 +196,7 @@ For example, if you want to quickly load a bunch of data files and plot column 0
 >>> s.plot.xy.files(0,2)
 ```
 
-will do the trick. If you want to quickly load a bunch of data files and plot some scripted combination of columns and header elements, you could use something like
+will do the trick. If you want to quickly load a hundred data files and plot some scripted combination of columns and header elements, you could use something like
 
 ```python
 >>> s.plot.xy.files('c(0)*1000', 'c(2)*cos(c(3))+h("Gain")')
@@ -189,10 +207,10 @@ will do the trick. If you want to quickly load a bunch of data files and plot so
 If you have a bunch of files and want to plot one data point per file, this is also possible, with scripts like
 
 ```python
->>> s.plot.xy.files('max(c(0))','h(0)',marker='o')
+>>> s.plot.xy.files('max(d[0])','h(0)',marker='o')
 ```
 
-Check out help(s.plot.xy.files) to learn about the various options. In fact, use help() on everything.
+Check out help(s.plot.xy.files) to learn about the various options. In fact, use help() for everything. This is where the bulk of the documentation lives.
 
 ## General Plotting 
 
@@ -223,15 +241,10 @@ Once you have data plotted, there are a whole mess of functions to tweak these p
 ```python
 >>> s.plot.tweaks
 ```
-
-Try, for example, manipulate_shown_data() or set_all_line_attributes(). The tweaks are all documented via help(). 
-
-I use tweaks so often I put them directly into the global namespace in my startup script with a line like
-
+or
 ```python
->>> import spinmob as s
->>> st = s.plot.tweaks
+>>> s.tweaks
 ```
-
+for short. Try, for example, set_all_line_attributes(), or shift(). 
 
 Up next: [RandomUsefulFunctions]
