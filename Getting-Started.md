@@ -1,13 +1,10 @@
-This was ported manually from the spinmob google code wiki, with git related edits.
-
-
 # Installing and Running
 
 #### 1. Install all the packages.
 
 **All-in-one:** If you don't care about long downloads or hard drive space, you can also get all of the necessary packages with [Python(x,y)](https://code.google.com/p/pythonxy/). 
 
-**Individual downloads:** Download and install [http://www.python.org/ python2.7], [http://www.scipy.org scipy and numpy], [http://matplotlib.sourceforge.net matplotlib], and [https://bitbucket.org/spyder-ide/spyderlib Spyder]
+**Individual downloads:** Download and install [http://www.python.org/ python2.7], [scipy and numpy](http://www.scipy.org), [matplotlib/pylab](http://matplotlib.sourceforge.net matplotlib), and [Spyder](https://bitbucket.org/spyder-ide/spyderlib Spyder).
 
 **Installing spinmob:** Finally make a "spinmob" folder in your [SitePackages python site-packages] directory and clone the spinmob repository there.
 
