@@ -1,6 +1,9 @@
 Generally useful information about spinmob development.
 
 
+### Code Structure
+
+
 ### Sourcetree
 For OSX and Windows SourceTree is a nice GUI for working with git.  Unfortunately it doesn't exist for linux.
 
