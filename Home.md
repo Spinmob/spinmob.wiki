@@ -24,4 +24,6 @@ It will plot as you go.
 
 The code is "self documented", meaning "if you use spyder you can learn by trying and reading the help() / code tips on the command line". Andrew also promised he'll start writing a tutorial, but he should really focus on his postdoc.
 
+If you are new to spinmob and want to using spinmob go [here](1. Getting Started)
+
 Anyway, this is definitely written by us for us, but if it's useful, enjoy!
