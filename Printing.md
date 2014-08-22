@@ -1,14 +1,13 @@
 Ported from google code site's wiki.
 
 
-#summary The spinmob guide to printing.
 
-= Printing =
+# Printing 
 
 Quickly printing formatted data with adequate blank space to take notes, draw pictures, etc. is a big strength of spinmob.  Setting up printing can be a bit tricky.  The information below will hopefully be of use to setup spinmob printing.
 
 
-== Windows 7 ==
+### Windows 7 
 
 On Windows 7 first download and install [http://www.ghostscript.com/ Ghostscript] and [http://pages.cs.wisc.edu/~ghost/gsview/ gsview].
 
@@ -32,24 +31,24 @@ To deal with spaces use the following, don't forget the 'r' out front.
 >>> s.prefs['print_command']=r'C:Lab\"printing with spaces directory"\Programming\Python\Win7_Print_to_Default.bat'
 }}}
 Now you should have printing enabled.  Make a figure and then run:
-{{{
+```python
 >>> s.printer()
-}}} 
+```
 to print and generate hard copies of nicely formatted figures.
 
-== Mac OSX 10.8  ==
+### Mac OSX 10.8  
 
 This applies to previous versions of OSX.
 
 Set a default mac printer using System Preferences.
 
 Then
-{{{
+```python
 >>> s.prefs['print_command']='lpr'
-}}}
+```
 
 and you can now print with
 
-{{{
+```python
 >>> s.printer()
-}}} 
+``` 
