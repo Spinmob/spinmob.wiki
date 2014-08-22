@@ -29,4 +29,4 @@ Old website:
 
 
 
-Anyway, this is definitely written by us (99.99% Jack Sankey) for us, but if it's useful, enjoy!
+Anyway, this is definitely written by us for us, but if it's useful, enjoy!
