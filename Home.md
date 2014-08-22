@@ -1,8 +1,7 @@
 Welcome to the spinmob wiki!
 
 
-
-Spinmob is designed as a quick interface for loading, saving, visualizing, and analyzing text-based data files. One can analyze and plot 100's of data files on the same set of axes with a single command line, e.g.
+Spinmob is designed as a quick interface for loading, saving, visualizing, and analyzing text-based data files.  It is free and cross-platform (Winodws, Mac and Linux). One can analyze and plot 100's of data files on the same set of axes with a single command line, e.g.
 
 ```python
 >>> import spinmob as s
