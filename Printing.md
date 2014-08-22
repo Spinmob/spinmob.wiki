@@ -1,4 +1,4 @@
-Ported from google code site's wiki.
+Ported from spinmob's google code wiki.
 
 
 
