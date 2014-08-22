@@ -12,24 +12,24 @@ Quickly printing formatted data with adequate blank space to take notes, draw pi
 On Windows 7 first download and install [http://www.ghostscript.com/ Ghostscript] and [http://pages.cs.wisc.edu/~ghost/gsview/ gsview].
 
 Second, generate a Windows ".bat" file, with contents similar to:
-{{{
+```
 C:\"Program Files"\Ghostgum\gsview\gsprint.exe -color %1
 if errorlevel 1 pause
-}}}
+```
 This obviously depends on the location of gsprint.exe.  This .bat file is good for default printing.  Label it "Win7_Print_To_Default.bat"
 
 Save this file somewhere, for example:
-{{{
+```
 "C:Lab\Programming\Python\Win7_Print_to_Default.bat"
-}}}
+```
 Finally, in python save the key value pair to your spinmob preferences:
-{{{
+```python
 >>> s.prefs['print_command']='C:Lab\\Programming\\Python\\Win7_Print_to_Default.bat'
-}}}
+```
 To deal with spaces use the following, don't forget the 'r' out front.
-{{{
+```python
 >>> s.prefs['print_command']=r'C:Lab\"printing with spaces directory"\Programming\Python\Win7_Print_to_Default.bat'
-}}}
+```
 Now you should have printing enabled.  Make a figure and then run:
 ```python
 >>> s.printer()
