@@ -1,9 +1,6 @@
 Welcome to the spinmob wiki!
 
-We're moving development to git because [Andrew Jayich](http://www.google.ca/search?q=andrew+jayich) says it's the way to go and he has more time than [Jack Sankey](http://www.physics.mcgill.ca/~jack). You can find the old spinmob at google sites for the time being. The wiki there will give you an idea how stuff works, but there are API changes and other improvements underway.
 
-Old website:
-https://code.google.com/p/spinmob/
 
 Spinmob is designed as a quick interface for loading, saving, visualizing, and analyzing text-based data files. One can analyze and plot 100's of data files on the same set of axes with a single command line, e.g.
 
@@ -24,6 +21,11 @@ It will plot as you go.
 
 The code is "self documented", meaning "if you use spyder you can learn by trying and reading the help() / code tips on the command line". Andrew also promised he'll start writing a tutorial, but he should really focus on his postdoc.
 
-If you are new to spinmob and want to using spinmob go [here](1. Getting Started)
+If you would like to start using spinmob go through the tutorial [here](1. Getting Started)
 
+
+We're moving development to git because [Andrew Jayich](http://www.google.ca/search?q=andrew+jayich) says it's the way to go and he has more time than [Jack Sankey](http://www.physics.mcgill.ca/~jack). You can find the old spinmob at google sites for the time being. The wiki there will give you an idea how stuff works, but there are API changes and other improvements underway.
+
+Old website:
+https://code.google.com/p/spinmob/
 Anyway, this is definitely written by us for us, but if it's useful, enjoy!
