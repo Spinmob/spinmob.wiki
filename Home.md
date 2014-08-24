@@ -5,7 +5,7 @@ Spinmob is designed as a quick interface for loading, saving, visualizing, and a
 
 ```python
 >>> import spinmob as s
->>> s.plot.xy.files(xscript="c(0)", yscript="cos(h('gain')*c(1)+c(2)*a) where a=pi")
+>>> s.plot.xy.files(xscript="c(0)", yscript="cos(h('gain')*c(1)+c(2))")
 ```
 
 will pop up a file dialog to select some data files, then plot some processed combination of data columns c() and header elements h() from each data set on the same set of axes. There is also a nonlinear fit routine for simultaneously fitting multiple datasets to a single set of parameters that you can test with this code:
