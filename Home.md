@@ -22,10 +22,6 @@ The code is "self documented", meaning "if you use spyder you can learn by tryin
 
 If you would like to start using spinmob go through the tutorial [here](1. Getting Started)
 
-
-We've moved development to git because [Andrew Jayich](http://www.google.ca/search?q=andrew+jayich) says it's the way to go and he has more time than [Jack Sankey](http://www.physics.mcgill.ca/~jack). You can find the old spinmob at google sites ([Old website](https://code.google.com/p/spinmob/)) for the time being, and the state of the old code is the Old_spinmob repository in this organization. The google site's wiki will give you an idea how stuff works, but there are API changes and other improvements underway.
-
-
-
+We've moved development to git because [Andrew Jayich](http://www.google.ca/search?q=andrew+jayich) says it's the way to go and he has more time than [Jack Sankey](http://www.physics.mcgill.ca/~jack). You can find the old spinmob at google sites ([Old website](https://code.google.com/p/spinmob/)) for the time being, or in the Old_spinmob repository in this organization. 
 
 Anyway, this is definitely written by us for us, but if it's useful, enjoy!
