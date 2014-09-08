@@ -22,7 +22,7 @@ It will plot as you go.
 
 Finally, there is a [host of time-saving shortcuts](5. Settings, Dialogs, Printing), and a [quick graphical interface builder](6. Easy GUI Generator (egg)).
 
-The code is "self documented", meaning "if you use spyder you can learn by trying and reading the help() / code tips on the command line". If you would like to start using spinmob I recommend going through the [tutorial](1. Getting Started). Feel free to fix typos as you go!
+The code is "self documented", meaning "if you use spyder you can learn by trying and reading the help() / code tips on the command line". If you would like to start using spinmob I recommend going through the [tutorial](1. Getting Started with Spinmob). Feel free to fix typos as you go!
 
 We've moved development to git because [Andrew Jayich](http://www.google.ca/search?q=andrew+jayich) says it's the way to go and he has more time than [Jack Sankey](http://www.physics.mcgill.ca/~jack). You can find the old spinmob at google sites ([Old website](https://code.google.com/p/spinmob/)) for the time being, or in the Old_spinmob repository in this organization. 
 
