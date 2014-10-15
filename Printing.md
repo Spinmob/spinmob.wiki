@@ -24,7 +24,7 @@ Finally, in python save the key value pair to your spinmob preferences:
 ```
 To deal with spaces use the following, don't forget the 'r' out front.
 ```python
->>> s.settings['instaprint']=r'C:Lab\"printing with spaces directory"\Programming\Python\Win7_Print_to_Default.bat'
+>>> s.settings['instaprint']=r'C:Lab\"printing with spaces directory"\Programming\Python\spinmob_print.bat'
 ```
 Now you should have printing enabled.  Make a figure and then run:
 ```python
