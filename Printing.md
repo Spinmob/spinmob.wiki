@@ -1,9 +1,9 @@
 Quickly printing formatted data with adequate blank space to take notes, draw pictures, etc. is a big strength of spinmob. Setting up printing can be a bit tricky. The information below will hopefully be of use to setup spinmob printing.
 
 
-== Windows 7 ==
+## Windows 7 
 
-On Windows 7 first download and install [http://www.ghostscript.com/ Ghostscript] and [http://pages.cs.wisc.edu/~ghost/gsview/ gsview].
+On Windows 7 first download and install (Ghostscript)[http://www.ghostscript.com/] and [http://pages.cs.wisc.edu/~ghost/gsview/ gsview].
 
 Second, generate a Windows ".bat" file, with contents similar to:
 {{{
