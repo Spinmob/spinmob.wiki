@@ -3,7 +3,7 @@ Quickly printing formatted data with adequate blank space to take notes, draw pi
 
 ## Windows 7 
 
-On Windows 7 first download and install (Ghostscript)[http://www.ghostscript.com/] and [http://pages.cs.wisc.edu/~ghost/gsview/ gsview].
+On Windows 7 first download and install [Ghostscript](http://www.ghostscript.com/) and [gsview](http://pages.cs.wisc.edu/~ghost/gsview/).
 
 Second, generate a Windows ".bat" file, with contents similar to:
 {{{
