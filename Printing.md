@@ -9,7 +9,7 @@ Second, generate a Windows ".bat" file, with contents similar to:
 ```
 C:\"Program Files"\Ghostgum\gsview\gsprint.exe -color %1
 if errorlevel 1 pause
-``
+```
 This obviously depends on the location of gsprint.exe.  This .bat file is good for default printing.  Label it "spinmob_print.bat", or similar.
 
 
