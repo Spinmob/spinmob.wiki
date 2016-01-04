@@ -7,3 +7,19 @@ Spinmob is designed as a high-level, concise, and easy-to-navigate library for a
 is produced with 3 lines of code. 
 
 As with all python goodness, spinmob is free and cross-platform. Check out the "chapters" on the right-hand side of this page to get a feel for what it can do (and learn a bit about python itself if you're new).
+
+### Installing spinmob with pip
+
+If you've installed either Anaconda Python 2.7 distribution or "pip", you can install from your operating system's command prompt:
+```
+pip install spinmob
+```
+
+To upgrade to the latest version:
+```
+pip install spinmob --upgrade --no-cache-dir
+```
+
+### Less-fancy, old method
+
+If pip doesn't work for some reason, this is a sure-fire method: Create a "spinmob" folder in python's [site-packages directory](https://github.com/Spinmob/spinmob/wiki/0.-Python-Bootcamp#modules) and either clone the spinmob repository there or download / unzip. We highly recommend using a git client as described on the [contributing](https://github.com/Spinmob/spinmob/wiki/7.-Github-Clients-&-Contributing) page.
