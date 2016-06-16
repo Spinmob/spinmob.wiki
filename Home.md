@@ -8,9 +8,9 @@ is produced with 3 lines of code.
 
 As with all python goodness, spinmob is free and cross-platform. Check out the "chapters" on the right-hand side of this page to get a feel for what it can do (and learn a bit about python itself if you're new).
 
-### Installing spinmob with pip
+### Installing spinmob from its [pypi repository](https://pypi.python.org/pypi/Spinmob)
 
-If you've installed either Anaconda Python 2.7 distribution or "pip", you can install from your operating system's command prompt:
+If you've installed either Anaconda Python 2.7 distribution or "pip", you can install spinmob from your operating system's command prompt:
 ```
 pip install spinmob
 ```
