@@ -19,7 +19,7 @@ To upgrade to the latest version:
 ```
 pip install spinmob --upgrade --no-cache-dir
 ```
-or, if you're Thomas, you can try
+or, if you're [Thomas](http://www.physics.mcgill.ca/~brunner/), you can try
 ```
 python -m pip install --upgrade --no-cache-dir
 ```
