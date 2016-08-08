@@ -19,6 +19,10 @@ To upgrade to the latest version:
 ```
 pip install spinmob --upgrade --no-cache-dir
 ```
+or, if you're Thomas, you can try
+```
+python -m pip install --upgrade --no-cache-dir
+```
 
 ### Less-fancy, old method
 
