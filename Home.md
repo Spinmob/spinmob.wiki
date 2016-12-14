@@ -10,7 +10,7 @@ As with all python goodness, spinmob is free and cross-platform. Check out the "
 
 ### Installing spinmob from its [pypi repository](https://pypi.python.org/pypi/Spinmob)
 
-If you've installed either Anaconda Python 2.7 distribution or "pip", you can install spinmob from your operating system's command prompt:
+Spinmob requires python 2.7 or higher. If you've installed either Anaconda Python distribution or "pip", you can install spinmob from your operating system's command prompt:
 ```
 pip install spinmob
 ```
@@ -22,6 +22,11 @@ pip install spinmob --upgrade --no-cache-dir
 or, if you're [Thomas](http://www.physics.mcgill.ca/~brunner/), you can try
 ```
 python -m pip install --upgrade --no-cache-dir
+```
+
+Spinmob also requires additional packages, as described in the "Getting Started" chapter. Anaconda includes everything you need but the latest pyqtgraph, which can also be installed with pip:
+```
+pip install pyqtgraph
 ```
 
 ### Less-fancy, old method
