@@ -20,7 +20,7 @@ Spinmob also requires additional packages, as described in the "Getting Started"
 pip install pyqtgraph
 ```
 
-When it is time to upgrade to the latest version:
+You should now have the latest version of everything. When it is time to upgrade to the latest, you can type
 ```
 pip install spinmob --upgrade --no-cache-dir
 ```
