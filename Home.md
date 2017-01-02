@@ -15,8 +15,12 @@ Spinmob requires python 2.7 or higher. If you've installed [Anaconda Python](htt
 ```
 pip install spinmob
 ```
+Spinmob also requires additional packages, as described in the "Getting Started" chapter. Anaconda includes everything you need but the latest pyqtgraph (version 0.10 or higher), which should also be installed with pip:
+```
+pip install pyqtgraph
+```
 
-To upgrade to the latest version:
+When it is time to upgrade to the latest version:
 ```
 pip install spinmob --upgrade --no-cache-dir
 ```
@@ -25,10 +29,7 @@ or, if you're [Thomas](http://www.physics.mcgill.ca/~brunner/), you can try
 python -m pip install --upgrade --no-cache-dir
 ```
 
-Spinmob also requires additional packages, as described in the "Getting Started" chapter. Anaconda includes everything you need but the latest pyqtgraph (version 0.10 or higher), which should also be installed with pip:
-```
-pip install pyqtgraph
-```
+
 
 ### Less-fancy, old method
 
