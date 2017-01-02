@@ -10,7 +10,7 @@ As with all python goodness, spinmob is free and cross-platform. Check out the "
 
 ### Installing spinmob from its [pypi repository](https://pypi.python.org/pypi/Spinmob)
 
-Spinmob requires python 2.7 or higher. If you've installed [Anaconda Python](https://store.continuum.io/cshop/anaconda/) or "pip", you can easily install spinmob from your operating system's command prompt (cmd.exe in Windows or terminal in OSX / Linux) with this command:
+Spinmob requires python 2.7 or higher. If you've installed [Anaconda Python](https://store.continuum.io/cshop/anaconda/) or "pip", you can easily install spinmob from your operating system's terminal ("cmd.exe" in Windows or "Terminal" in OSX / Linux) with this command:
 
 ```
 pip install spinmob
