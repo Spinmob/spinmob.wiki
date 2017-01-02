@@ -24,7 +24,7 @@ or, if you're [Thomas](http://www.physics.mcgill.ca/~brunner/), you can try
 python -m pip install --upgrade --no-cache-dir
 ```
 
-Spinmob also requires additional packages, as described in the "Getting Started" chapter. Anaconda includes everything you need but the latest pyqtgraph (version 0.10 or higher), which can also be installed with pip:
+Spinmob also requires additional packages, as described in the "Getting Started" chapter. Anaconda includes everything you need but the latest pyqtgraph (version 0.10 or higher), which should also be installed with pip:
 ```
 pip install pyqtgraph
 ```
