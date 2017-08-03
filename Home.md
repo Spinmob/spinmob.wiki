@@ -17,7 +17,7 @@ pip install numpy scipy matplotlib pyqtgraph spinmob
 
 ### Upgrading Spinmob
 
-You should now have the latest version of everything. When it is time to upgrade to the latest, you can type
+When it is time to upgrade to the latest, you can type
 ```
 pip install spinmob --upgrade --no-cache-dir
 ```
