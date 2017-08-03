@@ -12,14 +12,8 @@ As with all python goodness, spinmob is free and cross-platform. Check out the "
 
 The most reliable means of installing everything from scratch can be found in the [Python Bootcamp](https://github.com/Spinmob/spinmob/wiki/0.-Python-Boot-Camp) of this wiki. If you have a working python installation and just want to install Spinmob (and its dependencies), you can do so with "pip" from your system's command line ("Terminal" in OSX/Linux, "cmd.exe" in Windows):
 ```
-pip install numpy scipy matplotlib pyqtgraph
+pip install numpy scipy matplotlib pyqtgraph spinmob
 ```
-to install the prerequisites, and 
-```
-pip install spinmob
-```
-to install Spinmob itself.
-
 
 ### Upgrading Spinmob
 
