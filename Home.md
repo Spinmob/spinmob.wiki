@@ -8,17 +8,20 @@ is produced with 3 lines of code.
 
 As with all python goodness, spinmob is free and cross-platform. Check out the "chapters" on the right-hand side of this page to get a feel for what it can do (and learn a bit about python itself if you're new).
 
-### Installing spinmob from its [pypi repository](https://pypi.python.org/pypi/Spinmob)
+### Installing Spinmob from its [pypi repository](https://pypi.python.org/pypi/Spinmob)
 
-Spinmob requires python 2.7 or higher. If you've installed [Anaconda Python](https://store.continuum.io/cshop/anaconda/) or "pip", you can easily install spinmob from your operating system's terminal ("cmd.exe" in Windows or "Terminal" in OSX / Linux) with this command:
-
+The most reliable means of installing everything from scratch can be found in the [Python Bootcamp](https://github.com/Spinmob/spinmob/wiki/0.-Python-Boot-Camp) of this wiki. If you have a working python installation and just want to install Spinmob (and its dependencies), you can do so with "pip" from your system's command line ("Terminal" in OSX/Linux, "cmd.exe" in Windows):
+```
+pip install numpy scipy matplotlib pyqtgraph
+```
+to install the prerequisites, and 
 ```
 pip install spinmob
 ```
-Spinmob also requires additional packages, as described in the "Getting Started" chapter. Anaconda includes everything you need but the latest pyqtgraph (version 0.10 or higher), which should also be installed with pip:
-```
-pip install pyqtgraph
-```
+to install Spinmob itself.
+
+
+### Upgrading Spinmob
 
 You should now have the latest version of everything. When it is time to upgrade to the latest, you can type
 ```
