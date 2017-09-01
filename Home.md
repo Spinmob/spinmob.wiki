@@ -8,9 +8,12 @@ is produced with 3 lines of code.
 
 As with all python goodness, spinmob is free and cross-platform. Check out the "chapters" on the right-hand side of this page to get a feel for what it can do (and learn a bit about python itself if you're new).
 
-### Installing Spinmob from its [pypi repository](https://pypi.python.org/pypi/Spinmob)
+### Installing Spinmob from scratch
 
-The most reliable means of installing everything from scratch can be found in the [Python Bootcamp](https://github.com/Spinmob/spinmob/wiki/0.-Python-Boot-Camp) of this wiki. If you have a working python installation and just want to install Spinmob (and its dependencies), you can do so with "pip" from your system's command line ("Terminal" in OSX/Linux, "cmd.exe" in Windows):
+The most reliable means of installing everything from scratch can be found in the [Python Bootcamp](https://github.com/Spinmob/spinmob/wiki/0.-Python-Boot-Camp) of this wiki. 
+
+### Installing Spinmob into an existing python environment
+If you have a working python installation and just want to install Spinmob (and its dependencies), you can do so with "pip" from your system's command line ("Terminal" in OSX/Linux, "cmd.exe" in Windows):
 ```
 pip install numpy scipy matplotlib pyqtgraph spinmob
 ```
