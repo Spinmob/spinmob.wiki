@@ -17,6 +17,7 @@ If you have a working python installation and just want to install Spinmob (and 
 ```
 pip install numpy scipy matplotlib pyqtgraph spinmob
 ```
+I do not recommend this approach, as system python installs are finicky and often your system relies on them in weird ways. You may also want to install spyder IDE, as discussed in the bootcamp.
 
 ### Upgrading Spinmob
 
