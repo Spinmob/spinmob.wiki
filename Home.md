@@ -4,7 +4,11 @@ Spinmob is designed as a high-level, concise, and easy-to-navigate library for a
 
 ![example](https://github.com/Spinmob/spinmob/wiki/Home/Images/fit.png)
 
-is produced with 3 lines of code. 
+is produced with this (daisy-chained) command:
+
+```
+f = spinmob.data.fitter().set_functions().set_data().fit()
+```
 
 As with all python goodness, spinmob is free and cross-platform. Check out the "chapters" on the right-hand side of this page to get a feel for what it can do (and learn a bit about python itself if you're new).
 
