@@ -2,7 +2,7 @@ Welcome to the spinmob wiki!
 
 Spinmob is designed as a high-level, concise, and easy-to-navigate library for acquiring, saving, loading, visualizing, and analyzing ascii data files. For example, the following nonlinear fit: 
 
-![example](https://github.com/Spinmob/spinmob/wiki/4.-Fitting/background.PNG)
+![example](https://github.com/Spinmob/spinmob/wiki/Home/Images/fit.png)
 
 is produced with 3 lines of code. 
 
