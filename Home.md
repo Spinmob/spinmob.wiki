@@ -38,7 +38,7 @@ or, if you're [Thomas](http://www.physics.mcgill.ca/~brunner/), you can try
 python -m pip install --upgrade --no-cache-dir
 ```
 
-## Other installation techniques (pros only!): 
+## Other installation techniques (pros only!)
 
 ### Installing Spinmob into an existing python environment
 If you have a working python installation and just want to install Spinmob (and its dependencies), you can do so with "pip" from your system's command line ("Terminal" in OSX/Linux, "cmd.exe" in Windows):
@@ -48,6 +48,6 @@ pip install numpy scipy matplotlib pyqtgraph spyder spinmob
 I do not recommend this approach, as system python installs are finicky and often your system relies on them in weird ways. 
 
 
-### Less-fancy, old method
+### Direct download or git clone
 
 If pip doesn't work for some reason, this is a sure-fire method: Create a "spinmob" folder in python's [site-packages directory](https://github.com/Spinmob/spinmob/wiki/0.-Python-Bootcamp#modules) and either clone the spinmob repository there or download / unzip. We highly recommend using a git client as described on the [contributing](https://github.com/Spinmob/spinmob/wiki/7.-Github-Clients-&-Contributing) page.
