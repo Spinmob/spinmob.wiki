@@ -5,15 +5,13 @@ Spinmob is designed as a high-level, concise, and easy-to-navigate library for a
 ![Example fit](https://github.com/Spinmob/spinmob/wiki/Home/Images/fit.png)
 
 is produced with the following commands:
+
 ```
 f = spinmob.data.fitter()
 f.set_functions('a*x*cos(b*x)+c', 'a=-0.2, b, c=3')
 f.set_data([1, 2, 3, 4, 5], [1.7, 2, 3, 4, 3], 0.115)
 f.fit()
 ```
-The code's documentation can be accessed inline, for example by using <ctrl>-i in Spyder:
-
-![Example documentation](https://github.com/Spinmob/spinmob/wiki/Home/Images/help.png)
 
 As with all python goodness, spinmob is free and cross-platform. Check out the "chapters" on the right-hand side of this page to get a feel for what it can do (and learn a bit about python itself if you're new).
 
