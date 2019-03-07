@@ -23,22 +23,25 @@ Anaconda Python comes with a _lot_ of packages. Miniconda comes with the bare bo
 
 ### 2. Install Spinmob
 
-Spinmob requires python 2.7 or higher, and the following packages:
+Spinmob is tested against Python 3, but will likely still work with Python 2 (depreciated as of 2020). It relies on the following packages:
 
 * Scipy & Numpy for numerical calculations.
 * Matplotlib for publication-quality figures.
 * PyQtGraph for easy graphical development and fast plotting.
 
-Most of these are already installed with Anaconda Python, and everything can be installed using the `conda` command. To do so, open the "Terminal" on Linux/OSX, and "Anaconda Prompt" on Windows, and run the following commands:
+Most of these are already installed with Anaconda, and everything can be installed / verified using the `conda` command. To do so, open the "Terminal" on Linux/OSX, and "Anaconda Prompt" on Windows, and run the following commands:
 ```
 conda install numpy scipy matplotlib pyqtgraph spyder
+```
+Spinmob can then be installed with pip:
+```
 pip install spinmob
 ```
-It is also possible to upgrade Spinmob with pip:
+To upgrade Spinmob:
 ```
 pip install spinmob --upgrade --no-cache-dir
 ```
-or, if you're [Thomas](http://www.physics.mcgill.ca/~brunner/), you can try
+or, if you're [Thomas](http://www.physics.mcgill.ca/~brunner/):
 ```
 python -m pip install --upgrade --no-cache-dir
 ```
@@ -51,7 +54,7 @@ The world is moving to the IPython console so we will follow. Since Spinmob reli
 
 You can alternatively specify Qt5 or Qt4 if you know your Qt version. These days, it's Qt5 by default.
 
-### 4. From the command line, import spinmob and start playing:
+### 4. From the IPython console (or a script!), import spinmob and start playing:
 
 ```python
 In []: import spinmob as s
@@ -83,4 +86,4 @@ I do not recommend this approach, as system python installs are finicky and ofte
 
 ### Direct download or git clone
 
-If pip doesn't work for some reason, this is a sure-fire method: Create a "spinmob" folder in python's [site-packages directory](https://github.com/Spinmob/spinmob/wiki/0.-Python-Bootcamp#modules) and either clone the spinmob repository there or download / unzip. We highly recommend using a git client as described on the [contributing](https://github.com/Spinmob/spinmob/wiki/7.-Github-Clients-&-Contributing) page. Spinmob is designed to work when cloned directly into site-packages.
+If pip doesn't work for some reason, this is a sure-fire method: Create a "spinmob" folder in python's [site-packages directory](https://github.com/Spinmob/spinmob/wiki/1.-Python-Bootcamp#modules) and either clone the spinmob repository there or download / unzip. We highly recommend using a git client as described on the [contributing](https://github.com/Spinmob/spinmob/wiki/7.-Github-Clients-&-Contributing) page. Spinmob is designed to work when cloned directly into site-packages.
