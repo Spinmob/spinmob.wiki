@@ -86,4 +86,4 @@ I do not recommend this approach, as system python installs are finicky and ofte
 
 ### Direct download or git clone
 
-If pip doesn't work for some reason, this is a sure-fire method: Create a "spinmob" folder in python's [site-packages directory](https://github.com/Spinmob/spinmob/wiki/1.-Python-Bootcamp#modules) and either clone the spinmob repository there or download / unzip. We highly recommend using a git client as described on the [contributing](https://github.com/Spinmob/spinmob/wiki/7.-Github-Clients-&-Contributing) page. Spinmob is designed to work when cloned directly into site-packages.
+If pip doesn't work for some reason, this is a sure-fire method: Create a "spinmob" folder in python's [site-packages directory](https://github.com/Spinmob/spinmob/wiki/1.-Python-Boot-Camp#modules) and either clone the spinmob repository there or download / unzip. We highly recommend using a git client as described on the [contributing](https://github.com/Spinmob/spinmob/wiki/8.-Github-Clients-&-Contributing) page. Spinmob is designed to work when cloned directly into site-packages.
