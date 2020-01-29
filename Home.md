@@ -1,6 +1,6 @@
 Welcome to the spinmob wiki!
 
-Spinmob is designed as a high-level, concise, and easy-to-navigate library for acquiring, saving, loading, visualizing, and analyzing data. For example, the following nonlinear fit: 
+Spinmob is designed as a high-level, easy-to-navigate library for acquiring, saving, loading, visualizing, and analyzing data. For example, the following nonlinear fit: 
 
 ![Example fit](https://github.com/Spinmob/spinmob/wiki/Home/Images/fit.png)
 
@@ -13,7 +13,7 @@ f.set_data([1, 2, 3, 4, 5], [1.7, 2, 3, 4, 3], 0.115)
 f.fit()
 ```
 
-As with all python goodness, spinmob is free and cross-platform. Check out the "chapters" on the right-hand side of this page to get a feel for what it can do (and learn a bit about python itself if you're new).
+Check out the "chapters" on the right-hand side of this page to get a feel for what it can do (and learn a bit about python itself if you're new). By far the most popular features for new users are the fitting object (Chapter 4), the databox object (Chapter 2), and the GUI builder (Chapter 6). There are also a bunch of plotting shortcuts (Chapter 3) and a mess of random / potentially useful functions in spinmob.fun. All the code's documentation is readily accessible inside Spyder or your favorite IDE.
 
 ## Recommended method for installing everything
 
