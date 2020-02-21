@@ -31,7 +31,7 @@ Spinmob is tested against Python 3, but will likely still work with Python 2 (de
 
 Most of these are already installed with Anaconda, and everything can be installed / verified using the `conda` command. To do so, open the "Terminal" on Linux/OSX, and "Anaconda Prompt" on Windows, and run the following commands:
 ```
-conda install numpy scipy matplotlib pyqtgraph spyder
+conda install numpy scipy matplotlib pyqtgraph spyder pyopengl
 ```
 Spinmob can then be installed with pip:
 ```
