@@ -46,15 +46,7 @@ or, if you're [Thomas](http://www.physics.mcgill.ca/~brunner/):
 python -m pip install --upgrade --no-cache-dir
 ```
 
-### 3. Configure the IPython console in Spyder:
-
-The world is moving to the IPython console so we will follow. Since Spinmob relies heavily on interactive graphics, we must first tell IPython NOT plot things "in line". In Spyder, select the menu "Tools -> Preferences" then select "IPython console" on the left. Under the "Graphics" tab, set the "Backend" to "Automatic":
-
-![](/Spinmob/spinmob/wiki/Home/Images/IPython1.png)
-
-You can alternatively specify Qt5 or Qt4 if you know your Qt version. These days, it's Qt5 by default.
-
-### 4. From the IPython console (or a script!), import spinmob and start playing:
+### 3. From the IPython console (or a script!), import spinmob and start playing:
 
 ```python
 In []: import spinmob as s
