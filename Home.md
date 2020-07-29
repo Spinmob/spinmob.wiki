@@ -2,7 +2,7 @@ Welcome to the spinmob wiki!
 
 Spinmob is designed as a high-level, easy-to-navigate library for acquiring, saving, loading, visualizing, and analyzing data. For example, the following nonlinear fit: 
 
-![Example fit](https://github.com/Spinmob/spinmob/wiki/Home/Images/fit.png)
+![Example fit](https://github.com/Spinmob/spinmob/wiki/Home/fit.png)
 
 is produced with the following commands:
 
