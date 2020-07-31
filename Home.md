@@ -71,7 +71,7 @@ This should pop up a magnitude and phase plot for the supplied (default) complex
 ### Installing Spinmob into an existing python environment
 If you have a working python installation and just want to install Spinmob (and its dependencies), you can do so with "pip" from your system's command line ("Terminal" in OSX/Linux, "cmd.exe" in Windows):
 ```
-pip install numpy scipy matplotlib pyqtgraph spyder spinmob
+pip install numpy scipy matplotlib pyqtgraph spyder lmfit spinmob
 ```
 I do not recommend this approach, as system python installs are finicky and often your system relies on them in weird ways. 
 
