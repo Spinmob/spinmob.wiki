@@ -35,7 +35,7 @@ conda install numpy scipy matplotlib pyqtgraph pyopengl spyder
 ```
 Spinmob can then be installed with pip:
 ```
-pip install spinmob
+pip install spinmob lmfit
 ```
 To upgrade Spinmob:
 ```
@@ -54,7 +54,7 @@ In []: import spinmob as s
 
 In general, the module is designed so that there are fewer, high-level functions organized in a hierarchy, and the **library is meant to be learned by exploration on the command line and through the integrated help**. After importing, type `s.` and press the tab key to see what options are available. To play with data-related functionality, type `s.data.` and see what options appear. For plotting, `s.plot.`, and so on. There is additional functionality hidden in items starting with underscores, but I have not finished testing these functions and / or they are very low-level / weird. 
 
-Like all python, Spinmob's documentation is built in. Much of this is visible via code-completion or Spyder's Help window, which can be accessed by typing `<ctrl>-i` with your cursor positioned after the last character of an object. In the worst case you can use python's `help()` command, e.g. `help(s.plot.xy.data)`.
+Like all python, Spinmob's documentation is built in. Much of this is visible via code-completion or Spyder's Help window, which can be accessed by typing `<ctrl>-i` with your cursor positioned after the last character of an object. Or, you can use python's `help()` command, e.g. `help(s.plot.xy.data)`.
 
 When I have just finished a new install, my first test is always this command:
 
@@ -71,7 +71,7 @@ This should pop up a magnitude and phase plot for the supplied (default) complex
 ### Installing Spinmob into an existing python environment
 If you have a working python installation and just want to install Spinmob (and its dependencies), you can do so with "pip" from your system's command line ("Terminal" in OSX/Linux, "cmd.exe" in Windows):
 ```
-pip install numpy scipy matplotlib pyqtgraph spyder spinmob
+pip install numpy scipy matplotlib pyqtgraph spyder lmfit spinmob
 ```
 I do not recommend this approach, as system python installs are finicky and often your system relies on them in weird ways. 
 
