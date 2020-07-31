@@ -35,7 +35,7 @@ conda install numpy scipy matplotlib pyqtgraph pyopengl spyder
 ```
 Spinmob can then be installed with pip:
 ```
-pip install spinmob
+pip install spinmob lmfit
 ```
 To upgrade Spinmob:
 ```
