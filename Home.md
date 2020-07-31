@@ -54,7 +54,7 @@ In []: import spinmob as s
 
 In general, the module is designed so that there are fewer, high-level functions organized in a hierarchy, and the **library is meant to be learned by exploration on the command line and through the integrated help**. After importing, type `s.` and press the tab key to see what options are available. To play with data-related functionality, type `s.data.` and see what options appear. For plotting, `s.plot.`, and so on. There is additional functionality hidden in items starting with underscores, but I have not finished testing these functions and / or they are very low-level / weird. 
 
-Like all python, Spinmob's documentation is built in. Much of this is visible via code-completion or Spyder's Help window, which can be accessed by typing `<ctrl>-i` with your cursor positioned after the last character of an object. In the worst case you can use python's `help()` command, e.g. `help(s.plot.xy.data)`.
+Like all python, Spinmob's documentation is built in. Much of this is visible via code-completion or Spyder's Help window, which can be accessed by typing `<ctrl>-i` with your cursor positioned after the last character of an object. Or, you can use python's `help()` command, e.g. `help(s.plot.xy.data)`.
 
 When I have just finished a new install, my first test is always this command:
 
