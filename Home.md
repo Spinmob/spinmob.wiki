@@ -6,7 +6,8 @@ Spinmob is designed as a high-level, easy-to-navigate library for acquiring, sav
 
 is produced with the following commands:
 
-```
+```Python
+import spinmob
 f = spinmob.data.fitter()
 f.set_functions('a*x*cos(b*x)+c', 'a=-0.2, b, c=3')
 f.set_data([1, 2, 3, 4, 5], [1.7, 2, 3, 4, 3], 0.115)
