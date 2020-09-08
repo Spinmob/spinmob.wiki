@@ -66,7 +66,7 @@ In []: s.plot.magphase.function()
 
 This should pop up a magnitude and phase plot for the supplied (default) complex function 1/(1+1j*x). If it popped up, spinmob & all its dependencies are correctly installed.
 
-### Upgrading Spinmob
+## Upgrading Spinmob
 
 To upgrade Spinmob:
 ```
