@@ -47,14 +47,6 @@ Spinmob can then be installed with pip:
 ```
 pip install spinmob lmfit
 ```
-To upgrade Spinmob:
-```
-pip install spinmob --upgrade --no-cache-dir
-```
-or, if you're [Thomas](http://www.physics.mcgill.ca/~brunner/):
-```
-python -m pip install --upgrade --no-cache-dir
-```
 
 ### 3. From the IPython console (or a script!), import spinmob and start playing:
 
@@ -74,7 +66,16 @@ In []: s.plot.magphase.function()
 
 This should pop up a magnitude and phase plot for the supplied (default) complex function 1/(1+1j*x). If it popped up, spinmob & all its dependencies are correctly installed.
 
+### Upgrading Spinmob
 
+To upgrade Spinmob:
+```
+pip install spinmob --upgrade --no-cache-dir
+```
+or, if you're [Thomas](http://www.physics.mcgill.ca/~brunner/):
+```
+python -m pip install --upgrade --no-cache-dir
+```
 
 ## Other installation techniques (pros only!)
 
