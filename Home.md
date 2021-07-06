@@ -27,34 +27,29 @@ Check out the "chapters" on the right-hand side of this page to get a feel for w
 
 ## Recommended method for installing everything
 
-### 1. Install [Anaconda Python](https://www.anaconda.com/distribution/) or [Miniconda](https://conda.io/en/latest/miniconda.html)
+### 1. Install [Miniconda](https://conda.io/en/latest/miniconda.html) or the full [Anaconda Python](https://www.anaconda.com/distribution/).
 
 Anaconda Python comes with a _lot_ of packages. Miniconda comes with the bare bones, allowing you select only those packages you want. 
 
 ### 2. Install Spinmob
 
-Spinmob is tested against Python 3, but will likely still work with Python 2 (depreciated as of 2020). It relies on the following packages:
+The easiest way to install Spinmob is via `pip`, but we need to install pip first. From your console, run:
+```
+conda install pip
+```
+We then recommend simply installing Spinmob and Spyder (a great IDE) together
+```
+pip install spinmob spyder
+```
+You can leave spyder out, but you will then need to make sure you have some version of PyQt installed as well, e.g., by running `pip install pyqt5`.
 
-* Scipy & Numpy for numerical calculations.
-* Matplotlib for publication-quality figures.
-* PyQtGraph for easy graphical development and fast plotting.
-
-Most of these are already installed with Anaconda, and everything can be installed / verified using the `conda` command. To do so, open the "Terminal" on Linux/OSX, and "Anaconda Prompt" on Windows, and run the following commands (note `spyder` can be removed, but is recommended):
-```
-conda install numpy scipy matplotlib pyqtgraph pyopengl spyder
-```
-Spinmob can then be installed with pip:
-```
-pip install spinmob lmfit
-```
-
-### 3. From the IPython console (or a script!), import spinmob and start playing:
+### 3. From the IPython console, python console, or a script, import Spinmob and start playing:
 
 ```python
-In []: import spinmob as s
+import spinmob as s
 ```
 
-In general, the module is designed so that there are fewer, high-level functions organized in a hierarchy, and the **library is meant to be learned by exploration on the command line and through the integrated help**. After importing, type `s.` and press the tab key to see what options are available. To play with data-related functionality, type `s.data.` and see what options appear. For plotting, `s.plot.`, and so on. There is additional functionality hidden in items starting with underscores, but I have not finished testing these functions and / or they are very low-level / weird. 
+In general, the module is designed so that there are fewer high-level objects organized in a hierarchy, to facilitate **learning by exploration on the command line and integrated help functionality**. After importing, type `s.` and press the tab key to see what options are available. To play with data-related functionality, type `s.data.` and see what options appear. For plotting, `s.plot.`, and so on. 
 
 Like all python, Spinmob's documentation is built in. Much of this is visible via code-completion or Spyder's Help window, which can be accessed by typing `<ctrl>-i` with your cursor positioned after the last character of an object. Or, you can use python's `help()` command, e.g. `help(s.plot.xy.data)`.
 
@@ -82,7 +77,7 @@ python -m pip install --upgrade --no-cache-dir
 ### Installing Spinmob into an existing python environment
 If you have a working python installation and just want to install Spinmob (and its dependencies), you can do so with "pip" from your system's command line ("Terminal" in OSX/Linux, "cmd.exe" in Windows):
 ```
-pip install numpy scipy matplotlib pyqtgraph spyder lmfit spinmob
+pip install spinmob
 ```
 I do not recommend this approach, as system python installs are finicky and often your system relies on them in weird ways. 
 
