@@ -41,7 +41,7 @@ We then recommend simply installing Spinmob and Spyder (a great IDE) together
 ```
 pip install spinmob spyder
 ```
-You can leave spyder out, but you will then need to make sure you have some version of PyQt installed as well, e.g., by running `pip install pyqt5`.
+You can leave spyder out, but if you do, you will then need to make sure you have some version of PyQt installed as well, e.g., by running `pip install pyqt5`.
 
 ### 3. From the IPython console, python console, or a script, import Spinmob and start playing:
 
