@@ -43,13 +43,13 @@ pip install spinmob spyder
 ```
 You can leave spyder out, but if you do, you will then need to make sure you have some version of PyQt installed as well, e.g., by running `pip install pyqt5`.
 
-### 3. From the IPython console, python console, or a script, import Spinmob and start playing:
-
+### 3. Import spinmob and play
+If you're new to python, check the [Python Bootcamp](https://github.com/Spinmob/spinmob/wiki/1.-Python-Boot-Camp) section. Once you have a python console (ideally IPython, e.g., in Spyder), import spinmob with
 ```python
 import spinmob as s
 ```
 
-In general, the module is designed so that there are fewer high-level objects organized in a hierarchy, to facilitate **learning by exploration on the command line and integrated help functionality**. After importing, type `s.` and press the tab key to see what options are available. To play with data-related functionality, type `s.data.` and see what options appear. For plotting, `s.plot.`, and so on. 
+The module is designed so that there are fewer high-level objects organized in a hierarchy, to facilitate **learning by exploration on the command line and integrated help functionality**. After importing, type `s.` and press the tab key to see what options are available. To access data-related functionality, type `s.data.` and see what options appear. For plotting, `s.plot.`, and so on. 
 
 Like all python, Spinmob's documentation is built in. Much of this is visible via code-completion or Spyder's Help window, which can be accessed by typing `<ctrl>-i` with your cursor positioned after the last character of an object. Or, you can use python's `help()` command, e.g. `help(s.plot.xy.data)`.
 
