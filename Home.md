@@ -33,7 +33,7 @@ Anaconda Python comes with a _lot_ of packages. Miniconda comes with the bare bo
 
 ### 2. Install Spinmob
 
-The easiest way to install Spinmob is via `pip`, but we need to install pip first. From your console, run:
+The easiest way to install Spinmob is via `pip`, but we need to install `pip` first (note this may be installed already on newer Miniconda / Anaconda distributions). From your console, run:
 ```
 conda install pip
 ```
