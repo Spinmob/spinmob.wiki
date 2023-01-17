@@ -27,7 +27,7 @@ Check out the "chapters" on the right-hand side of this page to get a feel for w
 
 ## Recommended method for installing everything
 
-Below is the standard installation method that works most reliably. Note many people already have a conda python installation and either do not want to mess with it or cannot make the following installation work due to library conflicts; in these cases, we recommend creating a new conda environment as discussed below.
+Below is the standard installation method that works most reliably. Note many people already have a conda python installation and either do not want to mess with it or cannot make the following installation work due to library conflicts; in these cases, we recommend [creating a new conda environment](https://github.com/Spinmob/spinmob/wiki#creating-and-activating-a-new-environment) as discussed below.
 
 ### 1. Install [Miniconda](https://conda.io/en/latest/miniconda.html) or the full [Anaconda Python](https://www.anaconda.com/distribution/).
 
