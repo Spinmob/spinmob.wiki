@@ -27,28 +27,29 @@ Check out the "chapters" on the right-hand side of this page to get a feel for w
 
 ## Recommended method for installing everything
 
+Below is the standard installation method that works most reliably. Note many people already have a conda python installation and either do not want to mess with it or cannot make the following installation work due to library conflicts; in these cases, we recommend creating a new conda environment as discussed below.
+
 ### 1. Install [Miniconda](https://conda.io/en/latest/miniconda.html) or the full [Anaconda Python](https://www.anaconda.com/distribution/).
 
 Anaconda Python comes with a _lot_ of packages. Miniconda comes with the bare bones, allowing you select only those packages you want. 
 
 ### 2. Install Spinmob
 
-The easiest way to install Spinmob is via `pip`, but we need to install `pip` first (note this may be installed already on newer Miniconda / Anaconda distributions). From your console, run:
+The easiest way to install Spinmob is via `pip`, but we need to install `pip` first (note this may be installed already on newer Miniconda / Anaconda distributions). It's also good to install spyder via `conda` at the same time since they do a better job packaging that (and this will set up a few other things automatically that are helpful!). From your Anaconda prompt (or system terminal), run:
 ```
-conda install pip
+conda install pip spyder
 ```
-We then recommend simply installing Spinmob and Spyder (a great IDE) together
+Then install Spinmob with pip:
 ```
-pip install spinmob spyder
+pip install spinmob
 ```
-You can leave spyder out, but if you do, you will then need to make sure you have some version of PyQt installed as well, e.g., by running `pip install pyqt5`.
+Note you can leave spyder out, but if you do, you will then need to make sure you have some version of PyQt installed as well, e.g., by running `pip install pyqt5`.
 
 ### 3. Import spinmob and play
 If you're new to python, check the [Python Bootcamp](https://github.com/Spinmob/spinmob/wiki/1.-Python-Boot-Camp) section. Once you have a python console (ideally IPython, e.g., in Spyder), import spinmob with
 ```python
 import spinmob as s
 ```
-
 The module is designed so that there are fewer high-level objects organized in a hierarchy, to facilitate **learning by exploration on the command line and integrated help functionality**. After importing, type `s.` and press the tab key to see what options are available. To access data-related functionality, type `s.data.` and see what options appear. For plotting, `s.plot.`, and so on. 
 
 Like all python, Spinmob's documentation is built in. Much of this is visible via code-completion or Spyder's Help window, which can be accessed by typing `<ctrl>-i` with your cursor positioned after the last character of an object. Or, you can use python's `help()` command, e.g. `help(s.plot.xy.data)`.
@@ -60,6 +61,26 @@ In []: s.plot.magphase.function()
 ```
 
 This should pop up a magnitude and phase plot for the supplied (default) complex function 1/(1+1j*x). If it popped up, spinmob & all its dependencies are correctly installed.
+
+## Creating and Activating a New Environment
+
+If you wish to create a completely "clean" conda environment, you can do so with the following commands. Once a new environment is activated, you can then install packages as discussed above.
+
+1. To create a clean environment named `pants`, use the command below (following the resulting instructions):
+   ```
+   conda create --name pants
+   ```
+   
+2. To activate the environment:
+   ```
+   conda activate pants
+   ```
+
+3. To see which environments exist and which is activated (has a `*` next to it):
+   ```
+   conda env list
+   ```
+
 
 ## Upgrading Spinmob
 
