@@ -82,6 +82,37 @@ If you wish to create a completely "clean" conda environment, you can do so with
    ```
 
 
+## Windows (non-conda) standard installation (under construction)
+
+### 1. Install [Python 3](https://python.org)
+
+During the install, make sure to check the boxes for installing "pip" (for managing packages) and for adding python to environment variables (so you have access to these commands from the command prompt). I also like to choose a path that is easier to remember, e.g., a "Python3" folder in your user directory, so it's out of the way but easy to find. You will probably want to find this often.
+
+If you already have Python installed and / or do not want to mess with the default python libraries, you might consider creating a new virtual environment at this point, so that anything you do below will not affect the default installation. To create a virtual environment, open a command prompt and type something like
+```
+python -m venv my_new_environment
+```
+where `my_new_environment` can be replaced with whatever you like, e.g., `Spinmob`. This will create a directory of the same name in the same folder as that of the Python folder you chose during installation. To interact with this environment on the command prompt, you need to then activate it with (following the same example)
+```
+..\path\to\my_new_environment\Scripts\activate
+```
+If it works, you will see the name of your activated environment in parenthesis before your prompt. If you get a security error about running scripts being disabled, you may have to unlock this with the command
+```
+Set-ExecutionPolicy Unrestricted -Scope Process
+```
+first.
+
+### 2. Install spinmob
+
+From the command prompt, you can install packages with `pip`. To get spinmob running, use
+```
+pip install spinmob
+```
+This will download and install spinmob and all its dependencies except the finicky "PyQt", which is responsible for creating graphical interfaces. We intentionally left this choice up to you, because you cannot have more than one installed at a time, and many people have their own preferred version. If you do not have a PyQt variant installed, you can install one as follows:
+```
+pip install PyQt5
+```
+
 ## Upgrading Spinmob
 
 To upgrade Spinmob:
