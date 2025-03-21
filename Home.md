@@ -118,7 +118,9 @@ pip install PyQt5
 
 ### 1. Set up your Python environment
 
-Linux comes with at least one Python environment installed. You can see which version you have with the command `python3 --version`. If you want to use a different version, you'll have to read about how to do this for your specific Linux distribution. You will also need to make sure you have installed `venv` to create new Python virtual environments and `pip` to install Python packages. In Debian variants, this is achieved with `sudo apt-get install python3-venv python3-pip`. 
+Linux currently comes with at least one Python3 environment installed. You can see which version you have with the command `python3 --version`. If you want to use a different version, you'll have to read about how to do this for your specific Linux distribution. 
+
+You will also want to ensure you have installed `venv` to create new Python virtual environments and `pip` to install Python packages. In Debian variants, this is achieved with `sudo apt-get install python3-venv python3-pip`. 
 
 It is a *super* good idea not to mess with the default python installation's libraries, and to instead create a new virtual environment. To do so, open a command prompt and type something like
 ```
@@ -126,9 +128,14 @@ python3 -m venv my_new_environment
 ```
 where `my_new_environment` can be replaced with whatever you like, e.g., `Python3-Spinmob`. This will create a directory of the same name. To interact with this environment on the command prompt, you need to then activate it with (following the same example)
 ```
-source my_new_environment/Scripts/activate
+source my_new_environment/bin/activate
 ```
-If it works, you will see the name of your activated environment in parenthesis before your prompt.
+If it works, you will see the name of your activated environment in parenthesis before your prompt. If you want to always be in this environment, you can add a line like `source path/to/my_new_environment/bin/activate` to your `.bashrc` (or equivalent for non-Ubuntu-like systems).
+
+Finally, it's good to make sure the Python package `wheel` is installed with 
+```
+pip install wheel
+```
 
 ### 2. Install spinmob
 
