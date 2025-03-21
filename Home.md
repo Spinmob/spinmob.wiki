@@ -146,6 +146,11 @@ pip install spinmob
 This will download and install spinmob and all its dependencies except the finicky "PyQt", which is responsible for creating graphical interfaces. We intentionally left this choice up to you, because you cannot have more than one installed at a time, and many people have their own preferred version. If you do not have a PyQt variant installed, you can install one as follows:
 ```
 pip install PyQt5
+```
+
+## Configuring VSCode (under construction)
+
+I have found [VSCode](https://code.visualstudio.com/) to be the best environment for all things Python. It is a general-purpose tool, however, so it takes a little initial effort to get it configured for python.
 
 ## Upgrading Spinmob
 
@@ -157,15 +162,6 @@ or, if you're [Thomas](http://www.physics.mcgill.ca/~brunner/):
 ```
 python -m pip install --upgrade --no-cache-dir
 ```
-
-## Other installation techniques (pros only!)
-
-### Installing Spinmob into an existing python environment
-If you have a working python installation and just want to install Spinmob (and its dependencies), you can do so with "pip" from your system's command line ("Terminal" in OSX/Linux, "cmd.exe" in Windows):
-```
-pip install spinmob
-```
-I do not recommend this approach, as system python installs are finicky and often your system relies on them in weird ways. 
 
 
 ### Direct download or git clone
