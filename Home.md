@@ -86,25 +86,25 @@ If you wish to create a completely "clean" conda environment, you can do so with
 
 ### 1. Install [Python 3](https://python.org)
 
-During the install, make sure to check the boxes for installing "pip" (for managing packages) and for adding python to environment variables (so you have access to these commands from the command prompt). I also like to choose a path that is easier to remember, e.g., a "Python3" folder in your user directory, so it's out of the way but easy to find. You will probably want to find this often.
+**Windows:** Download the Python 3 installer from the above link and run it. During the install, make sure to check the boxes for installing "pip" (for managing packages) and for adding python to environment variables (so you have access to these commands from the command prompt). I also like to choose a path that is easier to remember, e.g., a "Python3" folder in your user directory, so it's out of the way but easy to find. You will probably want to find this often.
 
-If you already have Python installed and / or do not want to mess with the default python libraries, you might consider creating a new virtual environment at this point, so that anything you do below will not affect the default installation. To create a virtual environment, open a command prompt and type something like
+**Linux:** Linux usually comes with at least one Python3 environment installed. You can see which version you have with the command `python3 --version`. If you want to use a different version, you'll have to read about how to do this for your specific Linux distribution. You will also want to ensure you have installed `venv` to create new Python virtual environments and `pip` to install Python packages. In Debian variants, this is achieved with `sudo apt-get install python3-venv python3-pip`. 
+
+At this point, it is a *very* good idea to create a new virtual environment, so that anything you do beyond this point will not affect the default Python installation. To create a virtual environment, open a command prompt and type something like
 ```
 python -m venv my_new_environment
 ```
-where `my_new_environment` can be replaced with whatever you like, e.g., `Spinmob`. This will create a directory of the same name in the same folder as that of the Python folder you chose during installation. To interact with this environment on the command prompt, you need to then activate it with (following the same example)
-```
-..\path\to\my_new_environment\Scripts\activate
-```
-If it works, you will see the name of your activated environment in parenthesis before your prompt. If you get a security error about running scripts being disabled, you may have to unlock this with the command
-```
-Set-ExecutionPolicy Unrestricted -Scope Process
-```
-first.
+where `my_new_environment` can be replaced with whatever you like, e.g., `Python3_Spinmob`. This will create a directory of the same name. To interact with this environment on the command prompt, you need to then "activate" it:
+
+ * **Windows:** From the command prompt, run the `activate` script with `my_new_environment\Scripts\activate` (appropriately editing the path). If you get a security error about running scripts being disabled, you may have to first unlock this with the command `Set-ExecutionPolicy Unrestricted -Scope Process`.
+
+ * **Linux:** From the terminal, use the command `source my_new_environment/bin/activate` (appropriately editing the path). If you always want to use this Python environment in the terminal, you can add a similar command to your `.bashrc` script (or equivalent for non-Ubuntu-like distributions).
+
+If it works, you will see the name of your activated environment in parenthesis before your prompt. It is also a good idea to make sure the Python package `wheel` is installed with `pip install wheel`.
 
 ### 2. Install spinmob
 
-From the command prompt, you can install packages with `pip`. To get spinmob running, use
+You can then install packages with `pip`. To get spinmob running, use
 ```
 pip install spinmob
 ```
@@ -114,39 +114,6 @@ pip install PyQt5
 ```
 
 
-## Linux (non-conda) installation (under construction)
-
-### 1. Set up your Python environment
-
-Linux currently comes with at least one Python3 environment installed. You can see which version you have with the command `python3 --version`. If you want to use a different version, you'll have to read about how to do this for your specific Linux distribution. 
-
-You will also want to ensure you have installed `venv` to create new Python virtual environments and `pip` to install Python packages. In Debian variants, this is achieved with `sudo apt-get install python3-venv python3-pip`. 
-
-It is a *super* good idea not to mess with the default python installation's libraries, and to instead create a new virtual environment. To do so, open a command prompt and type something like
-```
-python3 -m venv my_new_environment
-```
-where `my_new_environment` can be replaced with whatever you like, e.g., `Python3-Spinmob`. This will create a directory of the same name. To interact with this environment on the command prompt, you need to then activate it with (following the same example)
-```
-source my_new_environment/bin/activate
-```
-If it works, you will see the name of your activated environment in parenthesis before your prompt. If you want to always be in this environment, you can add a line like `source path/to/my_new_environment/bin/activate` to your `.bashrc` (or equivalent for non-Ubuntu-like systems).
-
-Finally, it's good to make sure the Python package `wheel` is installed with 
-```
-pip install wheel
-```
-
-### 2. Install spinmob
-
-From the command prompt (with your virtual environment activated), you can install packages with `pip`. To get spinmob running, use
-```
-pip install spinmob
-```
-This will download and install spinmob and all its dependencies except the finicky "PyQt", which is responsible for creating graphical interfaces. We intentionally left this choice up to you, because you cannot have more than one installed at a time, and many people have their own preferred version. If you do not have a PyQt variant installed, you can install one as follows:
-```
-pip install PyQt5
-```
 
 ## Configuring VSCode (under construction)
 
