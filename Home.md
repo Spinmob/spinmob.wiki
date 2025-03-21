@@ -84,11 +84,11 @@ If you wish to create a completely "clean" conda environment, you can do so with
 
 ## Non-conda installation (under construction)
 
-### 1. Install [Python 3](https://python.org)
+### 1. Install Python
 
-**Windows:** Download the Python 3 installer from the above link and run it. During the install, make sure to check the boxes for installing "pip" (for managing packages) and for adding python to environment variables (so you have access to these commands from the command prompt). I also like to choose a path that is easier to remember, e.g., a "Python3" folder in your user directory, so it's out of the way but easy to find. You will probably want to find this often.
+**Windows:** Download the [Python 3](https://python.org) installer and run it. During the install, make sure to check the boxes for installing the package manager "pip", and for adding python to environment variables so you have easy access to everything from the command prompt. I also like to choose a path that is easier to remember, e.g., a "Python3" folder in your user directory, so it's out of the way but easy to find. You may want to find this often.
 
-**Linux:** Linux usually comes with at least one Python3 environment installed. You can see which version you have with the command `python3 --version`. If you want to use a different version, you'll have to read about how to do this for your specific Linux distribution. You will also want to ensure you have installed `venv` to create new Python virtual environments and `pip` to install Python packages. In Debian variants, this is achieved with `sudo apt-get install python3-venv python3-pip`. 
+**Linux:** Linux usually comes with at least one Python3 environment installed. You can see which version you have with the command `python3 --version`. If you want to use a different version, you'll have to read about how to do this for your specific Linux distribution. You will also want to make sure the Python packages `venv` and `pip` are installed, so you can create virtual environments and install python packages. In Debian/Ubuntu variants, e.g., this is achieved with `sudo apt-get install python3-venv python3-pip`. 
 
 At this point, it is a *very* good idea to create a new virtual environment, so that anything you do beyond this point will not affect the default Python installation. To create a virtual environment, open a command prompt and type something like
 ```
@@ -117,7 +117,7 @@ pip install PyQt5
 
 ## Configuring VSCode (under construction)
 
-I have found [VSCode](https://code.visualstudio.com/) to be the best environment for all things Python. It is a general-purpose tool, however, so it takes a little initial effort to get it configured for python.
+I have found [VSCode](https://code.visualstudio.com/) to be the best development environment for all things Python. It is a general-purpose tool, however, so it takes a little initial effort to get it configured for Python.
 
 ## Upgrading Spinmob
 
