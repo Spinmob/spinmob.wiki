@@ -100,7 +100,7 @@ where `my_new_environment` can be replaced with whatever you like, e.g., `Python
 
  * **Linux:** From the terminal, use the command `source my_new_environment/bin/activate` (appropriately editing the path). If you always want to use this Python environment in the terminal, you can add a similar command to your `.bashrc` script (or equivalent for non-Ubuntu-like distributions).
 
-If it works, you will see the name of your activated environment in parenthesis before your prompt. It is also a good idea to make sure the Python package `wheel` is installed with `pip install wheel`.
+If it works, you will see the name of your activated environment in parenthesis before your prompt. Sometimes an old version of pip is installed, and this can cause problems. It's a good idea to run `python -m pip install --upgrade pip` to make sure it's at the latest version. It is also a good idea to make sure the Python package `wheel` is installed with `pip install wheel`.
 
 ### 2. Install spinmob
 
