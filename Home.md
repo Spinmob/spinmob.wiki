@@ -82,7 +82,7 @@ If you wish to create a completely "clean" conda environment, you can do so with
    ```
 
 
-## Windows (non-conda) installation (under construction)
+## Non-conda installation (under construction)
 
 ### 1. Install [Python 3](https://python.org)
 
