@@ -119,6 +119,11 @@ pip install PyQt5
 
 I have found [VSCode](https://code.visualstudio.com/) to be the best development environment for all things Python. It is a general-purpose tool, however, so it takes a little initial effort to get it configured for Python.
 
+Tricks to explain eventually:
+ * Install Python Extension from Microsoft 
+ * Preferences -> Settings -> Extensions -> Python -> Default interpreter (enter the path to python executable)
+ * `ctrl`-`shift`-`p` "Python: Select Interpreter" "Enter interpreter path" "Find..." to browse.
+
 ## Upgrading Spinmob
 
 To upgrade Spinmob:
