@@ -92,7 +92,7 @@ If you wish to create a completely "clean" conda environment, you can do so with
 
 At this point, it is a *very* good idea to create a new virtual environment, so that anything you do beyond this point will not affect the default Python installation. To create a virtual environment, open a command prompt and type something like
 ```
-python -m venv my_new_environment
+python3 -m venv my_new_environment
 ```
 where `my_new_environment` can be replaced with whatever you like, e.g., `Python3_Spinmob`. This will create a directory of the same name. To interact with this environment on the command prompt, you need to then "activate" it:
 
@@ -108,7 +108,7 @@ You can then install packages with `pip`. To get spinmob running, use
 ```
 pip install spinmob
 ```
-This will download and install spinmob and all its dependencies except the finicky "PyQt", which is responsible for creating graphical interfaces. We intentionally left this choice up to you, because you cannot have more than one installed at a time, and many people have their own preferred version. If you do not have a PyQt variant installed, you can install one as follows:
+This will download and install spinmob and all its dependencies _except_ for the finicky "PyQt", which is responsible for creating graphics. We intentionally left this choice up to you, because you cannot have more than one installed at a time, and many people have their own preferred version. If you do not have a PyQt variant installed, you can install one as follows:
 ```
 pip install PyQt5
 ```
