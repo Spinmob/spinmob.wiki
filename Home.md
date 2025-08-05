@@ -112,6 +112,7 @@ This will download and install spinmob and all its dependencies _except_ for the
 ```
 pip install PyQt5
 ```
+On some systems importing spinmob will still fail, despite PyQt5 being present, complaining about libg or something. To rectify this, you may have to install `glib2-devel` or equivalent using `apt` or `zypper` or your distribution's package manager. Or dump your console's output into [claude](https://claude.ai) and ask it what happened. :)
 
 
 
