@@ -121,9 +121,11 @@ On some systems importing spinmob will still fail, despite PyQt5 being present, 
 I have found [VSCode](https://code.visualstudio.com/) to be the best development environment for all things Python. It is a general-purpose tool, however, so it takes a little initial effort to get it configured for Python.
 
 Tricks to explain eventually:
- * Install Python Extension from Microsoft 
- * Preferences -> Settings -> Extensions -> Python -> Default interpreter (enter the path to python executable)
- * `ctrl`-`shift`-`p` "Python: Select Interpreter" "Enter interpreter path" "Find..." to browse.
+ * Install the Python and Jupyter Extensions from Microsoft 
+ * EITHER: Preferences -> Settings -> Extensions -> Python -> Default interpreter (enter the path to python executable)
+ * OR: `ctrl`-`shift`-`p` "Python: Select Interpreter" "Enter interpreter path" "Find..." to browse.
+ * Bind shortcuts to Jupyter: Run current file in interactive terminal
+ * On first run, it may ask you to install libraries, e.g., ipykernel
 
 ## Upgrading Spinmob
 
