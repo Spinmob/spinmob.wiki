@@ -145,6 +145,7 @@ I have found [VSCode](https://code.visualstudio.com/) to be the best development
 
 Tricks to explain eventually:
  * Install the Python and Jupyter Extensions from Microsoft 
+ * Windows: install `ipykernel` with `pip install ipykernel`
  * EITHER: Preferences -> Settings -> Extensions -> Python -> Default interpreter (enter the path to python executable)
  * OR: `ctrl`-`shift`-`p` "Python: Select Interpreter" "Enter interpreter path" "Find..." to browse.
  * Bind shortcuts to Jupyter: Run current file in interactive terminal
