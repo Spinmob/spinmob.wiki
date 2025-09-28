@@ -86,23 +86,46 @@ If you wish to create a completely "clean" conda environment, you can do so with
 
 ### 1. Install Python
 
-**Windows:** Download the [Python 3](https://python.org) installer and run it. During the install, make sure to check the boxes for installing the package manager "pip", and for adding python to environment variables so you have easy access to everything from the command prompt. I also like to choose a path that is easier to remember, e.g., a "Python3" folder in your user directory, so it's out of the way but easy to find. You may want to find this often.
+**Windows:** Download the [Python 3](https://python.org) installer and run it. During the install, make sure to 
+ * check the boxes for installing the package manager "pip"
+ * add python to environment variables so you have easy access to everything from the command prompt. 
+I also like to choose a path that is easier to remember, e.g., a "Python3" folder in your user directory, so it's out of the way but easy to find. You may want to find this often.
 
 **Linux:** Linux usually comes with at least one Python3 environment installed. You can see which version you have with the command `python3 --version`. If you want to use a different version, you'll have to read about how to do this for your specific Linux distribution. You will also want to make sure the Python packages `venv` and `pip` are installed, so you can create virtual environments and install python packages. In Debian/Ubuntu variants, e.g., this is achieved with `sudo apt-get install python3-venv python3-pip`. 
+
+### 2. Create Environment
 
 At this point, it is a *very* good idea to create a new virtual environment, so that anything you do beyond this point will not affect the default Python installation. To create a virtual environment, open a command prompt and type something like
 ```
 python3 -m venv my_new_environment
 ```
-where `my_new_environment` can be replaced with whatever you like, e.g., `Python3_Spinmob`. This will create a directory of the same name. To interact with this environment on the command prompt, you need to then "activate" it:
+where `my_new_environment` can be replaced with whatever you like, e.g., `Python3_Spinmob`. This will create a directory of the same name. 
 
- * **Windows:** From the command prompt, run the `activate` script with `my_new_environment\Scripts\activate` (appropriately editing the path). If you get a security error about running scripts being disabled, you may have to first unlock this with the command `Set-ExecutionPolicy Unrestricted -Scope Process`.
+
+### 3. Activate Your Environment
+To interact with this environment on the command prompt, you need to "activate" it, every time:
+
+ * **Windows:** From the command prompt, run the `activate` script with `path\to\my_new_environment\Scripts\activate` (appropriately editing the path). 
+   * If you get a security error about running scripts being disabled, you may have to first unlock this with the command 
+     `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`.
 
  * **Linux:** From the terminal, use the command `source my_new_environment/bin/activate` (appropriately editing the path). If you always want to use this Python environment in the terminal, you can add a similar command to your `.bashrc` script (or equivalent for non-Ubuntu-like distributions).
 
-If it works, you will see the name of your activated environment in parenthesis before your prompt. Sometimes an old version of pip is installed, and this can cause problems. It's a good idea to run `python -m pip install --upgrade pip` to make sure it's at the latest version. It is also a good idea to make sure the Python package `wheel` is installed with `pip install wheel`.
+If it works, you will see the name of your activated environment in parenthesis before your prompt. 
 
-### 2. Install spinmob
+### 4. Update `pip` and Get `wheel`
+
+Sometimes an old version of pip is installed, and this can cause problems. It's a good idea to run 
+
+```python -m pip install --upgrade pip``` 
+
+to make sure it's at the latest version. It is also a good idea to make sure the Python package `wheel` is installed with 
+
+```
+pip install wheel
+```
+
+### 5. Install spinmob
 
 You can then install packages with `pip`. To get spinmob running, use
 ```
@@ -112,7 +135,7 @@ This will download and install spinmob and all its dependencies _except_ for the
 ```
 pip install PyQt5
 ```
-On some systems importing spinmob will still fail, despite PyQt5 being present, complaining about libg or something. To rectify this, you may have to install `glib2-devel` or equivalent using `apt` or `zypper` or your distribution's package manager. Or dump your console's output into [claude](https://claude.ai) and ask it what happened. :)
+On some (linux) systems importing spinmob will still fail, despite PyQt5 being present, complaining about libg or something. To rectify this, you may have to install `glib2-devel` or equivalent using `apt` or `zypper` or your distribution's package manager. Or dump your console's output into [claude](https://claude.ai) and ask it what happened. :)
 
 
 
