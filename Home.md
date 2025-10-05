@@ -86,10 +86,7 @@ If you wish to create a completely "clean" conda environment, you can do so with
 
 ### 1. Install Python
 
-**Windows:** Download the [Python 3](https://python.org) installer and run it. During the install, make sure to 
- * check the boxes for installing the package manager "pip"
- * add python to environment variables so you have easy access to everything from the command prompt. 
-I also like to choose a path that is easier to remember, e.g., a "Python3" folder in your user directory, so it's out of the way but easy to find. You may want to find this often.
+**Windows:** Install Python 3 from the built-in Microsoft store. You can get it from [python.org](https://python.org) but then you have to mess with environment variables.
 
 **Linux:** Linux usually comes with at least one Python3 environment installed. You can see which version you have with the command `python3 --version`. If you want to use a different version, you'll have to read about how to do this for your specific Linux distribution. You will also want to make sure the Python packages `venv` and `pip` are installed, so you can create virtual environments and install python packages. In Debian/Ubuntu variants, e.g., this is achieved with `sudo apt-get install python3-venv python3-pip`. 
 
