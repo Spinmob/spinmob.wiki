@@ -66,7 +66,7 @@ to make sure it's at the latest version. It is also a good idea to make sure the
 pip install wheel
 ```
 
-### 5. Install spinmob
+### 5. Install Spinmob and PyQt5
 
 You can then install packages with `pip`. To get spinmob running, use
 ```
