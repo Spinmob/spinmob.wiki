@@ -105,6 +105,7 @@ To interact with this environment on the command prompt, you need to "activate" 
  * **Windows:** From the command prompt, run the `activate` script with `path\to\my_new_environment\Scripts\activate` (appropriately editing the path). 
    * If you get a security error about running scripts being disabled, you may have to first unlock this with the command 
      `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`.
+   * I so often want to activate my python environment that I created a windows shortcut pointing to `C:\Windows\System32\cmd.exe /K "C:\path\to\my\Activate.bat"` (and add it to my start menu / pin it there).
 
  * **Linux:** From the terminal, use the command `source my_new_environment/bin/activate` (appropriately editing the path). If you always want to use this Python environment in the terminal, you can add a similar command to your `.bashrc` script (or equivalent for non-Ubuntu-like distributions).
 
@@ -134,6 +135,16 @@ pip install PyQt5
 ```
 On some (linux) systems importing spinmob will still fail, despite PyQt5 being present, complaining about libg or something. To rectify this, you may have to install `glib2-devel` or equivalent using `apt` or `zypper` or your distribution's package manager. Or dump your console's output into [claude](https://claude.ai) and ask it what happened. :)
 
+You can quickly test if spinmob is installed properly by typing
+```
+python
+```
+then
+```
+>>> import spinmob
+>>> spinmob.plot.xy.function()
+```
+which should pop up a plot of sin(x).
 
 
 ## Configuring VSCode (under construction)
