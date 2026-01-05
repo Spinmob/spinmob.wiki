@@ -94,13 +94,42 @@ which should pop up a plot of sin(x).
 
 I have found [VSCode](https://code.visualstudio.com/) to be the best development environment for all things Python. It is a general-purpose tool, however, so it takes a little initial effort to get it configured for Python.
 
-Tricks to explain eventually:
- * Install the Python and Jupyter Extensions from Microsoft 
- * Windows: install `ipykernel` with `pip install ipykernel`
- * EITHER: Preferences -> Settings -> Extensions -> Python -> Default interpreter (enter the path to python executable)
- * OR: `ctrl`-`shift`-`p` "Python: Select Interpreter" "Enter interpreter path" "Find..." to browse.
- * Bind shortcuts to Jupyter: Run current file in interactive terminal
- * On first run, it may ask you to install libraries, e.g., ipykernel
+### 1. Install Python / Jupyter Extensions & ipykernel
+
+After installing VSCode, install the Python and Jupyter Extensions (published by Microsoft). The easiest way to do this is to click the extensions button, search for and install "Python" and "Jupyter", as shown below (the other related packages will be installed at the same time).
+<img width="529" height="641" alt="image" src="https://github.com/user-attachments/assets/f28dd060-94b6-4620-9898-7a852be16f5c" />
+
+Then, from your environment-activated console (see above), install `ipykernel` with
+
+```
+pip install ipykernel
+```
+
+### 2. Choose a Python interpreter
+
+In order to run python scripts or commands, you need to tell VSCode which python environment to use. There are many ways to do this (e.g., `ctrl`-`shift`-`p` to bring up the command list, then start typing "interpreter" and look for a useful option), but here are some solid options:
+
+#### Option 1: Set a default environment
+
+Navigate the menus File -> Preferences -> Settings -> Extensions -> Python -> Default interpreter, and paste in the path to your favorite environment's python executable.
+
+#### Option 2: Choose it every time
+
+Before trying to run a script or create an interactive terminal (discussed below), you can choose your environment by clicking the little "Python" area at the bottom right of VSCode:
+<img width="575" height="184" alt="image" src="https://github.com/user-attachments/assets/4ca1c5fa-522c-40cc-b884-0ca510bf212b" />
+
+
+### 3. Shortcuts!
+
+I highly recommend configuring some nice shortcut keys to launch interpreters, execute scripts, etc. To do so, navigate the menus File -> Preferences -> Keyboard Shortcuts. I would set up easy shortcuts for at least these commands:
+
+ * Jupyter: Create Interactive Window
+ * Jupyter: Run Current File in Interactive Window
+ * Jupyter: Restart Kernel (resets all variables)
+
+From an interactive window, you can import libraries and play with different python objects in real time, with code-completion tips. It's a beautiful thing and a great way to learn the language. :)
+
+
 
 ## Upgrading Spinmob
 
