@@ -97,7 +97,8 @@ I have found [VSCode](https://code.visualstudio.com/) to be the best development
 ### 1. Install Python / Jupyter Extensions & ipykernel
 
 After installing VSCode, install the Python and Jupyter Extensions (published by Microsoft). The easiest way to do this is to click the extensions button, search for and install "Python" and "Jupyter", as shown below (the other related packages will be installed at the same time).
-<img width="529" height="641" alt="image" src="https://github.com/user-attachments/assets/f28dd060-94b6-4620-9898-7a852be16f5c" />
+
+<img width="300" alt="extensions selector" src="https://github.com/user-attachments/assets/f28dd060-94b6-4620-9898-7a852be16f5c" />
 
 Then, from your environment-activated console (see above), install `ipykernel` with
 
@@ -116,7 +117,8 @@ Navigate the menus File -> Preferences -> Settings -> Extensions -> Python -> De
 #### Option 2: Choose it every time
 
 Before trying to run a script or create an interactive terminal (discussed below), you can choose your environment by clicking the little "Python" area at the bottom right of VSCode:
-<img width="575" height="184" alt="image" src="https://github.com/user-attachments/assets/4ca1c5fa-522c-40cc-b884-0ca510bf212b" />
+
+<img width="400" alt="python selector" src="https://github.com/user-attachments/assets/4ca1c5fa-522c-40cc-b884-0ca510bf212b" />
 
 
 ### 3. Shortcuts!
