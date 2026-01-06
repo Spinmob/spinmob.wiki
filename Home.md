@@ -39,7 +39,7 @@ At this point, it is a *very* good idea to create a new virtual environment, so 
 ```
 python3 -m venv my_new_environment
 ```
-where `my_new_environment` can be replaced with whatever you like, e.g., `Python3_Spinmob`. This will create a directory of the same name. 
+where `my_new_environment` can be replaced with whatever you like, e.g., `Python3_Spinmob`. This will create a directory of the same name with a fully self-contained python environment inside. If you want to remove this environment, just delete the folder.
 
 
 ### 3. Activate Your Environment
