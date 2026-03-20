@@ -45,7 +45,7 @@ where `my_new_environment` can be replaced with whatever you like, e.g., `Python
 ### 3. Activate Your Environment
 To interact with this environment on the command prompt, you need to "activate" it, every time:
 
- * **Windows:** From the command prompt (`cmd.exe`, not powershell), run the `activate` script with `path\to\my_new_environment\Scripts\activate.bat` (appropriately editing the path). From powershell, you must run `activate.ps1` in the same folder.
+ * **Windows:** From the command prompt, run the appropriate `activate` script found in `my_new_environment\Scripts`. From `powershell.exe`, you must run `activate.ps1`, and from `cmd.exe` you must run `activate.bat`.
    * If you get a security error about running scripts being disabled, you may have to first unlock this with the command 
      `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`.
    * I so often want to activate my python environment that I created a windows shortcut pointing to `C:\Windows\System32\cmd.exe /K "C:\path\to\my\Activate.bat"` (and add it to my start menu / pin it there).
